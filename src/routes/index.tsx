@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { UserRound, Sparkles, ClipboardCheck, Rocket } from "lucide-react";
+import { UserRound, Sparkles, ClipboardCheck, Rocket, ArrowUpRight, ArrowRight } from "lucide-react";
 import { SiteLayout } from "@/components/SiteLayout";
-import fotoPrincipal from "@/assets/jadson-retrato-monocromatico.jpg.asset.json";
+import fotoPrincipal from "@/assets/jadson-retrato-sorrindo.jpg.asset.json";
 import { useEffect, useRef } from "react";
 
 export const Route = createFileRoute("/")({
@@ -25,7 +25,7 @@ function Index() {
     const image = portraitRef.current;
     if (image?.complete && image.naturalWidth === 0) {
       image.dataset.fallback = "true";
-      image.src = "/jadson-retrato-monocromatico.jpg";
+      image.src = "/jadson-retrato-sorrindo.jpg";
     }
   }, []);
   return (
@@ -34,7 +34,7 @@ function Index() {
       <section className="relative overflow-hidden">
         <div className="pointer-events-none absolute -top-40 -right-40 h-[480px] w-[480px] rounded-full bg-primary/5 blur-3xl" />
         <div className="relative mx-auto max-w-7xl px-6 pt-16 pb-20 sm:pt-20 lg:px-12 lg:pt-24 lg:pb-24">
-          <div className="mb-12 flex items-center justify-between gap-6 border-b border-border/60 pb-5 lg:mb-16">
+          <div className="hero-reveal mb-12 flex items-center justify-between gap-6 border-b border-border/60 pb-5 lg:mb-16">
             <div className="font-display text-xs tracking-wider text-primary">
               <span className="text-muted-foreground">//</span> 01 — sobre mim
             </div>
@@ -44,7 +44,7 @@ function Index() {
           </div>
 
           <div className="grid items-center gap-14 lg:grid-cols-12 lg:gap-16">
-            <div className="relative z-10 lg:col-span-6">
+            <div className="hero-reveal hero-reveal-delay-1 relative z-10 lg:col-span-6">
               <h1 className="max-w-xl text-balance font-display text-[clamp(2rem,3.15vw,3rem)] font-bold leading-[1.12]">
                 Só a <span className="text-primary text-glow">educação</span>{" "}
                 transforma uma sociedade, e o único agente desta mudança é o{" "}
@@ -56,17 +56,17 @@ function Index() {
                 crescimento pessoal à construção de <strong className="font-medium text-foreground">carreiras de impacto</strong>.
               </p>
               <div className="mt-10 flex flex-wrap gap-3">
-                <Link to="/convites" className="bg-primary px-7 py-4 font-display text-[11px] uppercase tracking-[0.18em] text-primary-foreground transition-colors hover:bg-accent hover:text-accent-foreground glow-sky">
-                  Convites para eventos
+                <Link to="/convites" className="inline-flex items-center justify-center gap-2 bg-primary px-7 py-4 font-display text-[11px] uppercase tracking-[0.18em] text-primary-foreground transition-all hover:bg-accent hover:text-accent-foreground glow-sky">
+                  Convites para eventos <ArrowUpRight size={14} strokeWidth={1.5} />
                 </Link>
-                <Link to="/metodologias-ativas" className="border border-border px-7 py-4 font-display text-[11px] uppercase tracking-[0.18em] text-foreground transition-colors hover:border-primary hover:text-primary">
-                  Conhecer o método
+                <Link to="/metodologias-ativas" className="inline-flex items-center justify-center gap-2 border border-border px-7 py-4 font-display text-[11px] uppercase tracking-[0.18em] text-foreground transition-colors hover:border-primary hover:text-primary">
+                  Conhecer o método <ArrowRight size={14} strokeWidth={1.5} />
                 </Link>
               </div>
             </div>
 
-            <div className="relative lg:col-span-5 lg:col-start-8">
-              <figure className="relative mx-auto max-w-lg lg:max-w-none">
+            <div className="hero-reveal hero-reveal-delay-2 relative lg:col-span-5 lg:col-start-8">
+              <figure className="group relative mx-auto max-w-lg lg:max-w-none">
                 <div aria-hidden="true" className="absolute -right-4 -top-4 h-24 w-24 border-r border-t border-primary/50" />
                 <div aria-hidden="true" className="absolute -bottom-4 -left-4 h-24 w-24 border-b border-l border-primary/50" />
                 <div className="relative border border-border bg-card p-2">
@@ -77,10 +77,10 @@ function Index() {
                       const image = event.currentTarget;
                       if (image.dataset.fallback) return;
                       image.dataset.fallback = "true";
-                      image.src = "/jadson-retrato-monocromatico.jpg";
+                      image.src = "/jadson-retrato-sorrindo.jpg";
                     }}
                     alt="Jadson Fernando Langkammer, professor de Ciência, Tecnologia e Inovação"
-                    className="aspect-[4/5] w-full object-cover object-[50%_46%] grayscale contrast-[1.08] brightness-[1.12]"
+                    className="aspect-[4/5] w-full object-cover object-[50%_46%] grayscale-[0.9] contrast-[1.06] brightness-[1.14] transition-all duration-700 ease-out group-hover:scale-[1.015] group-hover:grayscale-[0.7]"
                     loading="eager"
                   />
                   <div aria-hidden="true" className="pointer-events-none absolute inset-2 border border-foreground/10" />
@@ -96,7 +96,7 @@ function Index() {
             </div>
           </div>
 
-          <div className="mt-20 lg:mt-24">
+          <div className="hero-reveal hero-reveal-delay-3 mt-20 lg:mt-24">
             <div className="grid grid-cols-2 gap-px border-y border-border bg-border md:grid-cols-4">
               {[
                 ["+20", "anos em sala de aula"],
@@ -104,7 +104,7 @@ function Index() {
                 ["+10K", "alunos impactados"],
                 ["100%", "centrado no aluno"],
               ].map(([n, l]) => (
-                <div key={l} className="bg-background p-6 lg:px-8 lg:py-7">
+                <div key={l} className="bg-background p-6 transition-colors hover:bg-card lg:px-8 lg:py-7">
                   <div className="font-display text-3xl font-bold text-primary md:text-4xl">{n}</div>
                   <div className="mt-2 text-[10px] uppercase tracking-[0.18em] text-muted-foreground">{l}</div>
                 </div>

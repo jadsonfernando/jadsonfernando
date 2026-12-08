@@ -1,5 +1,6 @@
 # Roadmap
 
+- [x] Atualizar a foto principal pelo retrato sorrindo e aplicar refinamentos visuais e de movimento na abertura.
 - [x] Substituir a foto principal pelo retrato monocromático e refinar a abertura com moldura editorial e estatísticas discretas.
 - [x] Harmonizar a nova foto com a paleta cinza usando um efeito suave, sem alterar a imagem original.
 
