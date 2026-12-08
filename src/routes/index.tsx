@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { UserRound, Sparkles, ClipboardCheck, Rocket } from "lucide-react";
 import { SiteLayout } from "@/components/SiteLayout";
-import fotoPrincipal from "@/assets/jadson-retrato-jaqueta.jpg.asset.json";
+import fotoPrincipal from "@/assets/jadson-retrato-monocromatico.jpg.asset.json";
 import { useEffect, useRef } from "react";
 
 export const Route = createFileRoute("/")({
@@ -25,76 +25,88 @@ function Index() {
     const image = portraitRef.current;
     if (image?.complete && image.naturalWidth === 0) {
       image.dataset.fallback = "true";
-      image.src = "/jadson-retrato-jaqueta.jpg";
+      image.src = "/jadson-retrato-monocromatico.jpg";
     }
   }, []);
   return (
     <SiteLayout>
-      {/* HERO — broken grid: texto deslocado, foto sobreposta, stats flutuando */}
+      {/* HERO — composição editorial com retrato emoldurado */}
       <section className="relative overflow-hidden">
-        {/* glow decorativo */}
-        <div className="pointer-events-none absolute -top-40 -right-40 h-[480px] w-[480px] rounded-full bg-primary/10 blur-3xl" />
-        <div className="mx-auto max-w-7xl px-6 lg:px-12 pt-20 lg:pt-28 pb-32 lg:pb-40 relative">
-          <div className="grid lg:grid-cols-12 gap-10">
-            <div className="lg:col-span-7 relative z-10">
-              <div className="font-display text-xs tracking-wider text-primary">
-                <span className="text-muted-foreground">//</span> 01 — sobre mim
-              </div>
-              <h1 className="font-display text-[clamp(1.6rem,2.9vw,2.5rem)] font-bold leading-[1.2] mt-6 text-balance">
+        <div className="pointer-events-none absolute -top-40 -right-40 h-[480px] w-[480px] rounded-full bg-primary/5 blur-3xl" />
+        <div className="relative mx-auto max-w-7xl px-6 pt-16 pb-20 sm:pt-20 lg:px-12 lg:pt-24 lg:pb-24">
+          <div className="mb-12 flex items-center justify-between gap-6 border-b border-border/60 pb-5 lg:mb-16">
+            <div className="font-display text-xs tracking-wider text-primary">
+              <span className="text-muted-foreground">//</span> 01 — sobre mim
+            </div>
+            <div className="hidden font-display text-[10px] uppercase tracking-[0.2em] text-muted-foreground sm:block">
+              Professor · Pesquisador · Tutor
+            </div>
+          </div>
+
+          <div className="grid items-center gap-14 lg:grid-cols-12 lg:gap-16">
+            <div className="relative z-10 lg:col-span-6">
+              <h1 className="max-w-xl text-balance font-display text-[clamp(2rem,3.15vw,3rem)] font-bold leading-[1.12]">
                 Só a <span className="text-primary text-glow">educação</span>{" "}
                 transforma uma sociedade, e o único agente desta mudança é o{" "}
                 <span className="text-primary text-glow">professor.</span>
               </h1>
-              <p className="mt-8 text-base md:text-lg text-muted-foreground max-w-xl leading-relaxed">
-                <strong className="text-foreground font-medium">Jadson Fernando Langkammer</strong>, professor do núcleo de
-                Ciência, Tecnologia e Inovação tem atuação consolidada na <strong className="text-foreground font-medium">Educação Profissional e Tecnológica (EPT)</strong>. O <strong className="text-foreground font-medium">estudante e o seu protagonismo</strong> norteiam o centro da sua metodologia. À frente de projetos de <strong className="text-foreground font-medium">multidesenvolvimento</strong>, cria caminhos práticos que preparam estudantes do
-                crescimento pessoal à construção de <strong className="text-foreground font-medium">carreiras de impacto</strong>.
+              <p className="mt-8 max-w-xl border-l border-border pl-6 text-base leading-relaxed text-muted-foreground md:text-lg">
+                <strong className="font-medium text-foreground">Jadson Fernando Langkammer</strong>, professor do núcleo de
+                Ciência, Tecnologia e Inovação tem atuação consolidada na <strong className="font-medium text-foreground">Educação Profissional e Tecnológica (EPT)</strong>. O <strong className="font-medium text-foreground">estudante e o seu protagonismo</strong> norteiam o centro da sua metodologia. À frente de projetos de <strong className="font-medium text-foreground">multidesenvolvimento</strong>, cria caminhos práticos que preparam estudantes do
+                crescimento pessoal à construção de <strong className="font-medium text-foreground">carreiras de impacto</strong>.
               </p>
-              <div className="mt-14 lg:mt-16 flex flex-wrap gap-3">
-                <Link to="/convites" className="bg-primary text-primary-foreground px-7 py-4 text-[11px] font-display uppercase tracking-[0.18em] hover:bg-accent hover:text-accent-foreground transition-colors glow-sky">
+              <div className="mt-10 flex flex-wrap gap-3">
+                <Link to="/convites" className="bg-primary px-7 py-4 font-display text-[11px] uppercase tracking-[0.18em] text-primary-foreground transition-colors hover:bg-accent hover:text-accent-foreground glow-sky">
                   Convites para eventos
                 </Link>
-                <Link to="/metodologias-ativas" className="border border-border px-7 py-4 text-[11px] font-display uppercase tracking-[0.18em] text-foreground hover:border-primary hover:text-primary transition-colors">
+                <Link to="/metodologias-ativas" className="border border-border px-7 py-4 font-display text-[11px] uppercase tracking-[0.18em] text-foreground transition-colors hover:border-primary hover:text-primary">
                   Conhecer o método
                 </Link>
               </div>
             </div>
 
-            {/* Foto quebrando a coluna — sobrepõe o texto no desktop */}
-            <div className="lg:col-span-5 relative lg:mt-16 z-0">
-              <div className="absolute -inset-3 border border-primary/40 translate-x-3 translate-y-3" />
-              <img
-                ref={portraitRef}
-                src={fotoPrincipal.url}
-                onError={(event) => {
-                  const image = event.currentTarget;
-                  if (image.dataset.fallback) return;
-                  image.dataset.fallback = "true";
-                  image.src = "/jadson-retrato-jaqueta.jpg";
-                }}
-                alt="Prof. Jadson Fernando"
-                className="w-full aspect-[3/4] object-cover object-bottom grayscale-[0.85] contrast-[0.95] brightness-[0.95]"
-                loading="eager"
-              />
-              <div className="absolute -bottom-5 -left-5 bg-card border border-border px-5 py-4 glow-sky">
-                <div className="font-display text-[10px] text-primary">{"{ status: \"online\" }"}</div>
-                <div className="text-xs text-muted-foreground mt-1">Ciência · Tecnologia · Inovação</div>
-              </div>
+            <div className="relative lg:col-span-5 lg:col-start-8">
+              <figure className="relative mx-auto max-w-lg lg:max-w-none">
+                <div aria-hidden="true" className="absolute -right-4 -top-4 h-24 w-24 border-r border-t border-primary/50" />
+                <div aria-hidden="true" className="absolute -bottom-4 -left-4 h-24 w-24 border-b border-l border-primary/50" />
+                <div className="relative border border-border bg-card p-2">
+                  <img
+                    ref={portraitRef}
+                    src={fotoPrincipal.url}
+                    onError={(event) => {
+                      const image = event.currentTarget;
+                      if (image.dataset.fallback) return;
+                      image.dataset.fallback = "true";
+                      image.src = "/jadson-retrato-monocromatico.jpg";
+                    }}
+                    alt="Jadson Fernando Langkammer, professor de Ciência, Tecnologia e Inovação"
+                    className="aspect-[4/5] w-full object-cover object-[50%_46%] grayscale contrast-[1.08] brightness-[1.12]"
+                    loading="eager"
+                  />
+                  <div aria-hidden="true" className="pointer-events-none absolute inset-2 border border-foreground/10" />
+                </div>
+                <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-4 border-x border-b border-border bg-card px-4 py-4">
+                  <div className="truncate font-display text-[10px] text-primary">{"{ status: \"online\" }"}</div>
+                  <div className="shrink-0 text-[10px] uppercase tracking-[0.16em] text-muted-foreground">CT&I · EPT</div>
+                </div>
+                <figcaption className="absolute -left-8 bottom-16 hidden rotate-180 font-display text-[9px] uppercase tracking-[0.28em] text-muted-foreground [writing-mode:vertical-rl] sm:block">
+                  Ciência · Tecnologia · Inovação
+                </figcaption>
+              </figure>
             </div>
           </div>
 
-          {/* STATS — card deslocado, cruzando a dobra do hero */}
-          <div className="relative lg:absolute lg:left-12 lg:right-12 lg:-bottom-0 mt-16 lg:mt-0 z-20">
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-px bg-border border border-border glow-sky">
+          <div className="mt-20 lg:mt-24">
+            <div className="grid grid-cols-2 gap-px border-y border-border bg-border md:grid-cols-4">
               {[
                 ["+20", "anos em sala de aula"],
                 ["+80", "palestras realizadas"],
                 ["+10K", "alunos impactados"],
                 ["100%", "centrado no aluno"],
               ].map(([n, l]) => (
-                <div key={l} className="bg-card p-6 lg:p-8">
-                  <div className="font-display text-4xl md:text-5xl font-bold text-primary">{n}</div>
-                  <div className="text-[11px] uppercase tracking-[0.18em] text-muted-foreground mt-2">{l}</div>
+                <div key={l} className="bg-background p-6 lg:px-8 lg:py-7">
+                  <div className="font-display text-3xl font-bold text-primary md:text-4xl">{n}</div>
+                  <div className="mt-2 text-[10px] uppercase tracking-[0.18em] text-muted-foreground">{l}</div>
                 </div>
               ))}
             </div>
@@ -103,7 +115,7 @@ function Index() {
       </section>
 
       {/* PILARES — grid quebrado com blocos deslocados */}
-      <section className="border-t border-border bg-background lg:pt-32">
+      <section className="border-t border-border bg-background">
         <div className="mx-auto max-w-7xl px-6 lg:px-12 py-24 lg:py-32">
           <div className="grid md:grid-cols-12 gap-12">
             <div className="md:col-span-4 md:sticky md:top-32 self-start">
