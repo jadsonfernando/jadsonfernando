@@ -42,7 +42,7 @@
   --neutral-surface: oklch(0.29 0 0);
   --neutral-border: oklch(0.38 0 0);
   --silver: oklch(0.79 0 0);
-  --amber: oklch(0.8 0.13 78);
+  --navy: oklch(0.56 0.13 258);
   --soft-white: oklch(0.95 0 0);
   --neutral-muted: oklch(0.74 0 0);
   --grid-line: color-mix(in oklab, var(--neutral-border) 35%, transparent);
@@ -55,8 +55,8 @@
   --card-foreground: var(--foreground);
   --popover: var(--charcoal-raised);
   --popover-foreground: var(--foreground);
-  --primary: var(--amber);
-  --primary-foreground: var(--charcoal);
+  --primary: var(--navy);
+  --primary-foreground: var(--soft-white);
   --secondary: var(--neutral-surface);
   --secondary-foreground: var(--foreground);
   --muted: var(--neutral-surface);
@@ -67,7 +67,7 @@
   --destructive-foreground: var(--foreground);
   --border: var(--neutral-border);
   --input: var(--neutral-border);
-  --ring: var(--amber);
+  --ring: var(--navy);
 
   --font-display: "JetBrains Mono", ui-monospace, monospace;
   --font-serif: "JetBrains Mono", ui-monospace, monospace;

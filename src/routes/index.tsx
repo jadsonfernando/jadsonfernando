@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { UserRound, Sparkles, ClipboardCheck, Rocket, ArrowUpRight, ArrowRight } from "lucide-react";
 import { SiteLayout } from "@/components/SiteLayout";
-import fotoPrincipal from "@/assets/jadson-retrato-sorrindo.jpg.asset.json";
+import fotoPrincipal from "@/assets/jadson-retrato-cadeira.jpg.asset.json";
 import { useEffect, useRef } from "react";
 
 export const Route = createFileRoute("/")({
@@ -25,7 +25,7 @@ function Index() {
     const image = portraitRef.current;
     if (image?.complete && image.naturalWidth === 0) {
       image.dataset.fallback = "true";
-      image.src = "/jadson-retrato-sorrindo.jpg";
+      image.src = "/jadson-retrato-cadeira.jpg";
     }
   }, []);
   return (
@@ -51,15 +51,13 @@ function Index() {
                 <span className="text-primary text-glow">professor.</span>
               </h1>
               <p className="mt-8 max-w-xl border-l border-border pl-6 text-base leading-relaxed text-muted-foreground md:text-lg">
-                <strong className="font-medium text-foreground">Jadson Fernando</strong> é professor de Inovação e
-                Tecnologia, tem atuação consolidada na{" "}
-                <strong className="font-medium text-foreground">Educação Profissional e Tecnológica (EPT)</strong> e faz
-                parte do <strong className="font-medium text-foreground">mapa de mobilizadores da Google Gemini</strong>.
-                O <strong className="font-medium text-foreground">estudante e o seu protagonismo</strong> norteiam o
-                centro da sua metodologia. À frente de projetos de{" "}
-                <strong className="font-medium text-foreground">multidesenvolvimento</strong>, cria caminhos práticos
-                que preparam estudantes do crescimento pessoal à construção de{" "}
-                <strong className="font-medium text-foreground">carreiras de impacto</strong>.
+                <strong className="font-medium text-foreground">Jadson Fernando</strong> é professor de Inovação &amp; Tecnologia, tem atuação
+                consolidada na <strong className="font-medium text-foreground">Educação Profissional e Tecnológica</strong> e lidera o{" "}
+                <strong className="font-medium text-foreground">Grupo de Educadores Google</strong> na sua rede como{" "}
+                <strong className="font-medium text-foreground">Mobilizador da Google Gemini</strong>. O{" "}
+                <strong className="font-medium text-foreground">estudante e o seu protagonismo</strong> norteiam o centro da sua metodologia. À frente de
+                projetos de <strong className="font-medium text-foreground">ensino e pesquisa</strong>, cria caminhos práticos que preparam estudantes do
+                crescimento pessoal à construção de <strong className="font-medium text-foreground">carreiras de impacto</strong>.
               </p>
               <div className="mt-10 flex flex-wrap gap-3">
                 <Link to="/convites" className="inline-flex items-center justify-center gap-2 bg-primary px-7 py-4 font-display text-[11px] uppercase tracking-[0.18em] text-primary-foreground transition-all hover:bg-accent hover:text-accent-foreground glow-sky">
@@ -83,7 +81,7 @@ function Index() {
                       const image = event.currentTarget;
                       if (image.dataset.fallback) return;
                       image.dataset.fallback = "true";
-                      image.src = "/jadson-retrato-sorrindo.jpg";
+                      image.src = "/jadson-retrato-cadeira.jpg";
                     }}
                     alt="Jadson Fernando Langkammer, professor de Ciência, Tecnologia e Inovação"
                     className="aspect-[4/5] w-full object-cover object-[50%_46%] grayscale-[0.9] contrast-[1.06] brightness-[1.14] transition-all duration-700 ease-out group-hover:scale-[1.015] group-hover:grayscale-[0.7]"
