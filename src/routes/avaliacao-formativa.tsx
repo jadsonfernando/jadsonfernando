@@ -27,7 +27,7 @@ function Page() {
   return (
     <SiteLayout>
       <PageShell
-        kicker="04 — Avaliação Formativa"
+        kicker="Avaliação Formativa"
         title="Avaliar é, antes de tudo, ensinar."
         lede="A avaliação formativa devolve à aprendizagem seu sentido pedagógico. Em vez de medir o fim, ela acompanha o caminho — e o transforma."
       >

@@ -20,3 +20,4 @@
 - [x] Consolidar todo o conteúdo de Metodologias Ativas e Avaliação Formativa em Práticas Pedagógicas, preservando a introdução atual e removendo os menus separados.
 - [x] Home: título do Sobre em tamanho mais harmônico com a foto.
 - [x] Store: símbolo de marca registrada após o nome e 3 livros — Metodologia da Repetição (descrição preservada), Storytelling [48 histórias para transformar a sua mentalidade] e Métodos e Processos [Como aplicar Metodologias Ativas].
+- [x] Retirar números dos títulos das seções e trocar a foto principal (MATH.jpg).

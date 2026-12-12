@@ -49,7 +49,7 @@ function Page() {
   return (
     <SiteLayout>
       <PageShell
-        kicker="06 — Convites"
+        kicker="Convites"
         title="Contrate uma experiência transformadora."
         lede="Escolha o formato e conte o contexto — eu cuido do resto: conteúdo sob medida, entrega impecável e impacto que fica."
       >

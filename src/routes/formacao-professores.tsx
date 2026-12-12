@@ -49,7 +49,7 @@ function FormacaoProfessores() {
   return (
     <SiteLayout>
       <PageShell
-        kicker="Edição 07 · Formação"
+        kicker="Formação"
         title="Formação de Pares."
         lede="Trilhas desenhadas para que professores experimentem, adaptem e sustentem novas práticas — não apenas conheçam ferramentas."
       >

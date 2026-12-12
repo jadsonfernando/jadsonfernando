@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { UserRound, Sparkles, ClipboardCheck, Rocket, ArrowUpRight, ArrowRight } from "lucide-react";
 import { SiteLayout } from "@/components/SiteLayout";
-import fotoPrincipal from "@/assets/jadson-retrato-cadeira.jpg.asset.json";
+import fotoPrincipal from "@/assets/jadson-notebook.jpg.asset.json";
 import { useEffect, useRef } from "react";
 
 export const Route = createFileRoute("/")({
@@ -25,7 +25,7 @@ function Index() {
     const image = portraitRef.current;
     if (image?.complete && image.naturalWidth === 0) {
       image.dataset.fallback = "true";
-      image.src = "/jadson-retrato-cadeira.jpg";
+      image.src = "/jadson-notebook.jpg";
     }
   }, []);
   return (
@@ -36,10 +36,10 @@ function Index() {
         <div className="relative mx-auto max-w-7xl px-6 pt-16 pb-20 sm:pt-20 lg:px-12 lg:pt-24 lg:pb-24">
           <div className="hero-reveal mb-12 flex items-center justify-between gap-6 border-b border-border/60 pb-5 lg:mb-16">
             <div className="font-display text-xs tracking-wider text-primary">
-              <span className="text-muted-foreground">//</span> 01 — sobre mim
+              <span className="text-muted-foreground">//</span> sobre mim
             </div>
             <div className="hidden font-display text-[10px] uppercase tracking-[0.2em] text-muted-foreground sm:block">
-              Professor · Pesquisador · Tutor
+              Tecnologia da Informação
             </div>
           </div>
 
@@ -81,10 +81,10 @@ function Index() {
                       const image = event.currentTarget;
                       if (image.dataset.fallback) return;
                       image.dataset.fallback = "true";
-                      image.src = "/jadson-retrato-cadeira.jpg";
+                      image.src = "/jadson-notebook.jpg";
                     }}
-                    alt="Jadson Fernando Langkammer, professor de Ciência, Tecnologia e Inovação"
-                    className="aspect-[4/5] w-full object-cover object-[50%_46%] grayscale-[0.9] contrast-[1.06] brightness-[1.14] transition-all duration-700 ease-out group-hover:scale-[1.015] group-hover:grayscale-[0.7]"
+                    alt="Jadson Fernando trabalhando no notebook"
+                    className="aspect-[4/5] w-full object-cover object-[60%_40%] grayscale-[0.9] contrast-[1.06] brightness-[1.14] transition-all duration-700 ease-out group-hover:scale-[1.015] group-hover:grayscale-[0.7]"
                     loading="eager"
                   />
                   <div aria-hidden="true" className="pointer-events-none absolute inset-2 border border-foreground/10" />
@@ -124,7 +124,7 @@ function Index() {
           <div className="grid md:grid-cols-12 gap-12">
             <div className="md:col-span-4 md:sticky md:top-32 self-start">
               <div className="font-display text-xs tracking-wider text-primary">
-                <span className="text-muted-foreground">//</span> 02 — ecossistema da aprendizagem
+                <span className="text-muted-foreground">//</span> ecossistema da aprendizagem
               </div>
               <h2 className="font-display text-3xl md:text-5xl font-bold mt-6 leading-tight">
                 Ecossistema da <span className="text-primary">Aprendizagem</span>
@@ -157,7 +157,7 @@ function Index() {
         <div className="pointer-events-none absolute -bottom-40 -left-40 h-[420px] w-[420px] rounded-full bg-primary/10 blur-3xl" />
         <div className="mx-auto max-w-5xl px-6 lg:px-12 py-24 lg:py-32 relative">
           <div className="font-display text-xs tracking-wider text-primary">
-            <span className="text-muted-foreground">//</span> 03 — manifesto
+            <span className="text-muted-foreground">//</span> manifesto
           </div>
           <h2 className="font-display text-3xl md:text-5xl font-bold mt-6 leading-[1.05] text-balance">
             O que <span className="text-primary">me move_</span>

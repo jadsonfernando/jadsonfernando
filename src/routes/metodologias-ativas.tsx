@@ -29,7 +29,7 @@ function Page() {
   return (
     <SiteLayout>
       <PageShell
-        kicker="03 — Metodologias Ativas"
+        kicker="Metodologias Ativas"
         title="Ativo mais precioso do processo — o estudante."
         lede="Métodos que substituem a passividade pela autoria. Aqui, ensinar é projetar experiências em que aprender faz sentido."
       >

@@ -34,7 +34,7 @@ function Page() {
   return (
     <SiteLayout>
       <PageShell
-        kicker="05 — Projetos"
+        kicker="Projetos"
         title="Ideias que viraram prática."
         lede="Uma seleção de projetos, formações e pesquisas em educação, tecnologia e desenvolvimento pessoal."
       >

@@ -34,7 +34,7 @@ function Page() {
   return (
     <SiteLayout>
       <PageShell
-        kicker="07 — Store"
+        kicker="Store"
         title="Métodos e Processos."
         lede="Um livro para quem cansou de teoria bonita e quer transformar a aula — hoje."
       >

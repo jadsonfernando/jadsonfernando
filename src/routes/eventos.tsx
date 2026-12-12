@@ -29,7 +29,7 @@ function Page() {
   return (
     <SiteLayout>
       <PageShell
-        kicker="02 — Eventos"
+        kicker="Eventos"
         title="Onde estarei. Onde estive."
         lede="Eventos de Inovação e Tecnologia, Workshops, Clínicas e Oficinas Tecnológicas, Palestras e Curadoria."
       >
