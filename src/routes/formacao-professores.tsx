@@ -50,7 +50,7 @@ function FormacaoProfessores() {
     <SiteLayout>
       <PageShell
         kicker="Formação"
-        title="Formação de Pares."
+        title="Formação entre Pares."
         lede="Trilhas desenhadas para que professores experimentem, adaptem e sustentem novas práticas — não apenas conheçam ferramentas."
       >
         <div className="grid md:grid-cols-2 gap-x-16 gap-y-14">
