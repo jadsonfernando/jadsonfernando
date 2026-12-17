@@ -6,9 +6,9 @@ export const Route = createFileRoute("/comunidade")({
   head: () => ({
     meta: [
       { title: "Comunidade — Jadson Fernando" },
-      { name: "description", content: "Espaço para educadores que conectam disciplinas, trocam práticas e construem carreiras de impacto." },
-      { property: "og:title", content: "Comunidade de Educadores Multipotenciais — Jadson Fernando" },
-      { property: "og:description", content: "Junte-se a educadores que transformam a sala de aula em laboratório de possibilidades." },
+      { name: "description", content: "Grupo de Educadores Google Brasil na Regional de Teófilo Otoni." },
+      { property: "og:title", content: "GEG Brasil — Regional de Teófilo Otoni" },
+      { property: "og:description", content: "Grupo de Educadores Google Brasil na Regional de Teófilo Otoni." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -20,18 +20,18 @@ export const Route = createFileRoute("/comunidade")({
 const cards = [
   {
     icon: Shuffle,
-    title: "Multidisciplinaridade",
-    body: "Quebre barreiras entre áreas do saber. Aqui a tecnologia, as ciências e as humanidades se encontram para criar aprendizagens significativas.",
+    title: "Aprender juntos",
+    body: "Formações, encontros e desafios para explorar Google for Education e Gemini na prática pedagógica.",
   },
   {
     icon: Users,
-    title: "Troca Prática",
-    body: "Compartilhe estratégias, recursos e experiências reais de sala de aula. Aprenda com quem está na prática todos os dias.",
+    title: "Compartilhar práticas",
+    body: "Educadores da regional trocam experiências, recursos e soluções reais de sala de aula.",
   },
   {
     icon: Briefcase,
-    title: "Carreira de Impacto",
-    body: "Desenvolva competências que vão além da escola: liderança, inovação, comunicação e projetos que abrem novos caminhos profissionais.",
+    title: "Inovar na regional",
+    body: "Projetos que levam tecnologia, protagonismo e inovação às escolas da Regional de Teófilo Otoni.",
   },
 ];
 
@@ -40,8 +40,8 @@ function Page() {
     <SiteLayout>
       <PageShell
         kicker="Comunidade"
-        title="CEM >> Comunidade de Educadores Multipotenciais"
-        lede="Junte-se a educadores que transformam a sala de aula em laboratório de possibilidades."
+        title="Grupo de Educadores Google Brasil na Regional de Teófilo Otoni"
+        lede="Educadores da Regional de Teófilo Otoni conectados para aprender, compartilhar e inovar com as ferramentas Google for Education."
       >
         <div className="grid md:grid-cols-3 gap-6">
           {cards.map((card) => (
@@ -64,13 +64,13 @@ function Page() {
               QUERO SER PARTE
             </h2>
             <p className="mt-4 text-muted-foreground max-w-xl mx-auto">
-              Entre para o ecossistema e comece a interagir com outros pares [educadores multipotenciais].
+              Entre para o grupo e comece a interagir com educadores da Regional de Teófilo Otoni.
             </p>
             <a
               href="https://chat.whatsapp.com/CwvGn9kLCS046fhd5vc2D0"
               className="inline-flex items-center gap-3 mt-8 border border-primary/40 bg-primary/10 text-primary px-8 py-3.5 text-xs uppercase tracking-[0.18em] font-medium hover:bg-primary hover:text-primary-foreground transition-colors"
             >
-              ENTRAR NO ECOSSISTEMA
+              ENTRAR NO GRUPO
               <ArrowRight size={16} />
             </a>
           </div>

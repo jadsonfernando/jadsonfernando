@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
 import { SiteLayout, PageShell } from "@/components/SiteLayout";
-import fotoConvite from "@/assets/jadson-perfil-convite.jpg.asset.json";
+import fotoConvite from "@/assets/jadson-convite-sorrindo.jpg.asset.json";
 
 
 export const Route = createFileRoute("/convites")({
@@ -69,23 +69,23 @@ function Page() {
             ))}
 
             <div className="mt-2 grid grid-cols-[auto_minmax(0,1fr)] items-center gap-4">
-              <div className="h-16 w-16 shrink-0 overflow-hidden rounded-full border border-border p-0.5">
+              <div className="h-24 w-24 shrink-0 overflow-hidden rounded-full border border-border p-1">
                 <img
                   src={fotoConvite.url}
                   onError={(e) => {
                     const img = e.currentTarget;
                     if (img.dataset.fallback) return;
                     img.dataset.fallback = "true";
-                    img.src = "/jadson-perfil-convite.jpg";
+                    img.src = "/jadson-convite-sorrindo.jpg";
                   }}
                   alt="Jadson Fernando"
-                  className="h-full w-full rounded-full object-cover scale-[2] origin-[50%_8%] grayscale-[0.6]"
+                  className="h-full w-full rounded-full object-cover scale-[1.7] origin-[47%_26%] grayscale-[0.6]"
                   loading="lazy"
                 />
               </div>
               <div className="min-w-0">
-                <div className="font-display text-sm text-foreground">Jadson Fernando</div>
-                <div className="text-xs text-muted-foreground">Quem recebe e responde o seu convite.</div>
+                <div className="font-display text-base text-foreground">Jadson Fernando</div>
+                <div className="text-sm text-muted-foreground">Quem recebe e responde o seu convite.</div>
               </div>
             </div>
           </div>

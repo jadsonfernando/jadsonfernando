@@ -21,3 +21,8 @@
 - [x] Home: título do Sobre em tamanho mais harmônico com a foto.
 - [x] Store: símbolo de marca registrada após o nome e 3 livros — Metodologia da Repetição (descrição preservada), Storytelling [48 histórias para transformar a sua mentalidade] e Métodos e Processos [Como aplicar Metodologias Ativas].
 - [x] Retirar números dos títulos das seções e trocar a foto principal (MATH.jpg).
+- [x] Convites: foto do Jadson um pouco maior.
+- [x] Projetos: adicionar Math.Lab [Laboratório de Aprendizagem em Matemática].
+- [x] Renomear Currículo Exponencial para Currículo Magno.
+- [ ] Link dos mobilizadores Gemini (aguardando endereço).
+- [x] Comunidade: trocar conteúdo pelo Grupo de Educadores Google Brasil na Regional de Teófilo Otoni.
