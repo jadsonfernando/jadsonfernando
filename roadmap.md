@@ -24,5 +24,7 @@
 - [x] Convites: foto do Jadson um pouco maior.
 - [x] Projetos: adicionar Math.Lab [Laboratório de Aprendizagem em Matemática].
 - [x] Renomear Currículo Exponencial para Currículo Magno.
-- [ ] Link dos mobilizadores Gemini (aguardando endereço).
+- [x] Link dos mobilizadores Gemini na apresentação da home.
 - [x] Comunidade: trocar conteúdo pelo Grupo de Educadores Google Brasil na Regional de Teófilo Otoni.
+
+- [x] Convites: substituir pela foto IMG_9744.JPG e ampliar discretamente o retrato.

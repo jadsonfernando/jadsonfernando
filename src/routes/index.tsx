@@ -54,7 +54,7 @@ function Index() {
                 <strong className="font-medium text-foreground">Jadson Fernando</strong> é professor de Inovação &amp; Tecnologia, tem atuação
                 consolidada na <strong className="font-medium text-foreground">Educação Profissional e Tecnológica</strong> e lidera o{" "}
                 <strong className="font-medium text-foreground">Grupo de Educadores Google</strong> na sua rede como{" "}
-                <strong className="font-medium text-foreground">Mobilizador da Google Gemini</strong>. O{" "}
+                <a href="https://sites.google.com/saladeaula.org/geminisummit/mobilizadores/mapa-de-mobilizadores" target="_blank" rel="noopener noreferrer" className="font-medium text-foreground underline decoration-silver/50 underline-offset-4 transition-colors hover:decoration-foreground focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring">Mobilizador da Google Gemini</a>. O{" "}
                 <strong className="font-medium text-foreground">estudante e o seu protagonismo</strong> norteiam o centro da sua metodologia. À frente de
                 projetos de <strong className="font-medium text-foreground">ensino e pesquisa</strong>, cria caminhos práticos que preparam estudantes do
                 crescimento pessoal à construção de <strong className="font-medium text-foreground">carreiras de impacto</strong>.
