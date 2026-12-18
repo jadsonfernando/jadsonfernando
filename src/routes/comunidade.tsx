@@ -6,9 +6,9 @@ export const Route = createFileRoute("/comunidade")({
   head: () => ({
     meta: [
       { title: "Comunidade — Jadson Fernando" },
-      { name: "description", content: "Grupo de Educadores Google Brasil na Regional de Teófilo Otoni." },
-      { property: "og:title", content: "GEG Brasil — Regional de Teófilo Otoni" },
-      { property: "og:description", content: "Grupo de Educadores Google Brasil na Regional de Teófilo Otoni." },
+      { name: "description", content: "O GEG Teófilo Otoni promove encontros preparatórios, oficinas e tira-dúvidas em cada etapa." },
+      { property: "og:title", content: "Grupo de Educadores Google Brasil - 37ª SRE" },
+      { property: "og:description", content: "O GEG Teófilo Otoni promove encontros preparatórios, oficinas e tira-dúvidas em cada etapa." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -40,8 +40,8 @@ function Page() {
     <SiteLayout>
       <PageShell
         kicker="Comunidade"
-        title="Grupo de Educadores Google Brasil na Regional de Teófilo Otoni"
-        lede="Educadores da Regional de Teófilo Otoni conectados para aprender, compartilhar e inovar com as ferramentas Google for Education."
+        title="Grupo de Educadores Google Brasil - 37ª SRE"
+        lede="O GEG Teófilo Otoni promove encontros preparatórios, oficinas e tira-dúvidas em cada etapa."
       >
         <div className="grid md:grid-cols-3 gap-6">
           {cards.map((card) => (
@@ -64,7 +64,7 @@ function Page() {
               QUERO SER PARTE
             </h2>
             <p className="mt-4 text-muted-foreground max-w-xl mx-auto">
-              Entre para o grupo e comece a interagir com educadores da Regional de Teófilo Otoni.
+              Entre para o grupo de educadores Google e comece a interagir com outros educadores da sua região.
             </p>
             <a
               href="https://chat.whatsapp.com/CwvGn9kLCS046fhd5vc2D0"
