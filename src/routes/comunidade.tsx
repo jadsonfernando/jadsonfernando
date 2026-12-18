@@ -1,14 +1,17 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { SiteLayout, PageShell } from "@/components/SiteLayout";
-import { Users, Shuffle, Briefcase, ArrowRight } from "lucide-react";
+import { Users, BookOpen, Sparkles, Heart, ArrowRight } from "lucide-react";
+import gegBrasil from "@/assets/geg-brasil-comunidade.png.asset.json";
+
+const introduction = "Os GEGs (Grupos de Educadores Google) são comunidades de educadores que aprendem, compartilham e inspiram uns aos outros para atender às necessidades dos alunos por meio de soluções tecnológicas, dentro e fora da sala de aula.";
 
 export const Route = createFileRoute("/comunidade")({
   head: () => ({
     meta: [
-      { title: "Comunidade — Jadson Fernando" },
-      { name: "description", content: "O GEG Teófilo Otoni promove encontros preparatórios, oficinas e tira-dúvidas em cada etapa." },
-      { property: "og:title", content: "Grupo de Educadores Google Brasil - 37ª SRE" },
-      { property: "og:description", content: "O GEG Teófilo Otoni promove encontros preparatórios, oficinas e tira-dúvidas em cada etapa." },
+      { title: "GEG Teófilo Otoni — Jadson Fernando" },
+      { name: "description", content: introduction },
+      { property: "og:title", content: "GEG Teófilo Otoni" },
+      { property: "og:description", content: introduction },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -19,19 +22,20 @@ export const Route = createFileRoute("/comunidade")({
 
 const cards = [
   {
-    icon: Shuffle,
-    title: "Aprender juntos",
-    body: "Formações, encontros e desafios para explorar Google for Education e Gemini na prática pedagógica.",
-  },
-  {
     icon: Users,
-    title: "Compartilhar práticas",
-    body: "Educadores da regional trocam experiências, recursos e soluções reais de sala de aula.",
+    title: "Para professores por professores",
   },
   {
-    icon: Briefcase,
-    title: "Inovar na regional",
-    body: "Projetos que levam tecnologia, protagonismo e inovação às escolas da Regional de Teófilo Otoni.",
+    icon: BookOpen,
+    title: "Promovem o letramento digital e as tecnologias do Google no processo de aprendizagem",
+  },
+  {
+    icon: Sparkles,
+    title: "Conectam, informam e inspiram professores",
+  },
+  {
+    icon: Heart,
+    title: "São divertidos 😍",
   },
 ];
 
@@ -40,10 +44,20 @@ function Page() {
     <SiteLayout>
       <PageShell
         kicker="Comunidade"
-        title="Grupo de Educadores Google Brasil - 37ª SRE"
-        lede="O GEG Teófilo Otoni promove encontros preparatórios, oficinas e tira-dúvidas em cada etapa."
+        title="GEG Teófilo Otoni"
+        lede={introduction}
       >
-        <div className="grid md:grid-cols-3 gap-6">
+        <figure className="mb-12 border-y border-border/60 py-8">
+          <img
+            src={gegBrasil.url}
+            alt="Grupo de Educadores Google Brasil — Colabore, Aprenda, Compartilhe, Inspire"
+            width={1017}
+            height={593}
+            fetchPriority="high"
+            className="mx-auto h-auto w-full max-w-[280px] opacity-90 sm:max-w-[320px]"
+          />
+        </figure>
+        <div className="grid md:grid-cols-2 gap-6">
           {cards.map((card) => (
             <div
               key={card.title}
@@ -52,8 +66,7 @@ function Page() {
               <div className="inline-flex items-center justify-center w-12 h-12 border border-primary/40 bg-primary/10 text-primary mb-6">
                 <card.icon size={22} strokeWidth={1.5} />
               </div>
-              <h3 className="font-display text-2xl text-foreground">{card.title}</h3>
-              <p className="mt-4 text-muted-foreground leading-relaxed text-sm">{card.body}</p>
+              <h3 className="font-display text-lg md:text-xl leading-relaxed text-foreground">{card.title}</h3>
             </div>
           ))}
         </div>
