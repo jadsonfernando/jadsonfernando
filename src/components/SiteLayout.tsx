@@ -126,15 +126,18 @@ export function SiteFooter() {
   );
 }
 
-export function PageShell({ kicker, title, lede, children }: { kicker: string; title: string; lede?: string; children: ReactNode }) {
+export function PageShell({ kicker, title, lede, headerAside, children }: { kicker: string; title: string; lede?: string; headerAside?: ReactNode; children: ReactNode }) {
   return (
     <div className="mx-auto max-w-7xl px-6 lg:px-12 py-24 lg:py-32">
-      <div className="max-w-3xl">
+      <div className={headerAside ? "grid items-center gap-10 lg:grid-cols-[minmax(0,1fr)_320px] lg:gap-16" : "max-w-3xl"}>
+        <div className="min-w-0">
         <div className="font-display text-xs tracking-wider text-primary">
           <span className="text-muted-foreground">//</span> {kicker}
         </div>
         <h1 className="font-display text-4xl md:text-6xl font-bold mt-6 text-balance leading-[1.02]">{title}</h1>
         {lede && <p className="mt-8 text-lg md:text-xl text-muted-foreground max-w-2xl leading-relaxed">{lede}</p>}
+        </div>
+        {headerAside}
       </div>
       <div className="mt-20">{children}</div>
     </div>

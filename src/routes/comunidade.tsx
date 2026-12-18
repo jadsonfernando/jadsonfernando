@@ -46,8 +46,8 @@ function Page() {
         kicker="Comunidade"
         title="GEG Teófilo Otoni"
         lede={introduction}
-      >
-        <figure className="mb-12 border-y border-border/60 py-8">
+        headerAside={
+        <figure className="flex items-center justify-center border-y border-border/60 py-8 lg:border-y-0 lg:border-l lg:pl-8">
           <img
             src={gegBrasil.url}
             alt="Grupo de Educadores Google Brasil — Colabore, Aprenda, Compartilhe, Inspire"
@@ -57,6 +57,8 @@ function Page() {
             className="mx-auto h-auto w-full max-w-[280px] opacity-90 sm:max-w-[320px]"
           />
         </figure>
+        }
+      >
         <div className="grid md:grid-cols-2 gap-6">
           {cards.map((card) => (
             <div
