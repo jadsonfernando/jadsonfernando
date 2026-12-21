@@ -17,7 +17,7 @@ export const Route = createFileRoute("/projetos")({
 });
 
 const projetos = [
-  { y: "2026", t: "Math.Lab", k: "Laboratório", d: "Um laboratório de aprendizagem em Matemática onde o estudante experimenta, investiga e constrói o raciocínio na prática." },
+  { y: "2026", t: "Math.Lab", k: "Laboratório", d: "Laboratório de aprendizagem em Matemática onde o estudante experimenta, investiga e constrói modelos e compreende toda cadeia de raciocínio na prática." },
   { y: "2026", t: "Soft Skills e o protagonismo estudantil", k: "Formação", d: "O talento contrata, o comportamento promove: uma experiência imersiva que transforma comunicação, empatia e resiliência em vantagem competitiva real — a habilidade que nenhum algoritmo substitui." },
   { y: "2026", t: "Economia da Atenção", k: "Palestra", d: "Sua atenção é a moeda mais valiosa do século — e cada algoritmo disputa um pedaço dela. Uma experiência que expõe quem realmente lucra com a sua distração e mostra como retomar o controle do foco, transformando atenção em aprendizagem, presença e resultados." },
   { y: "2025–2026", t: "Agosto das Juventudes", k: "Circuito de palestras", d: "Um circuito de palestras que colocou energia, voz e protagonismo na frente da juventude: tecnologia, propósito e futuro construído junto com quem está no começo da jornada — levando inspiração prática a escolas de todo o estado." },
