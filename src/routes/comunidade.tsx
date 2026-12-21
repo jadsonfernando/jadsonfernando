@@ -26,12 +26,12 @@ const cards = [
     title: "De profe. para profe. 🤝",
   },
   {
-    icon: BookOpen,
-    title: "Promovem o letramento digital e as tecnologias do Google no processo de aprendizagem",
-  },
-  {
     icon: Sparkles,
     title: "Conectam, informam e inspiram professores",
+  },
+  {
+    icon: BookOpen,
+    title: "Promovem o letramento digital e as tecnologias do Google no processo de aprendizagem",
   },
   {
     icon: Heart,
