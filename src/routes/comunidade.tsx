@@ -1,7 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { SiteLayout, PageShell } from "@/components/SiteLayout";
 import { Users, BookOpen, Sparkles, Heart, ArrowRight } from "lucide-react";
-import gegBrasil from "@/assets/geg-brasil-comunidade.png.asset.json";
 
 const introduction = "Os GEGs (Grupos de Educadores Google) são comunidades de educadores que aprendem, compartilham e inspiram uns aos outros para atender às necessidades dos alunos por meio de soluções tecnológicas, dentro e fora da sala de aula.";
 
@@ -49,7 +48,7 @@ function Page() {
         headerAside={
         <figure className="flex items-center justify-center border-y border-border/60 py-8 lg:border-y-0 lg:border-l lg:pl-8">
           <img
-            src={gegBrasil.url}
+            src="/geg-brasil-comunidade.png"
             alt="Grupo de Educadores Google Brasil — Colabore, Aprenda, Compartilhe, Inspire"
             width={1017}
             height={593}

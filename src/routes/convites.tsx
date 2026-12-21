@@ -1,7 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
 import { SiteLayout, PageShell } from "@/components/SiteLayout";
-import fotoConvite from "@/assets/jadson-perfil-convites-atual.jpg.asset.json";
 
 
 export const Route = createFileRoute("/convites")({
@@ -71,7 +70,7 @@ function Page() {
             <div className="mt-2 grid grid-cols-[auto_minmax(0,1fr)] items-center gap-4">
               <div className="h-28 w-28 sm:h-32 sm:w-32 shrink-0 overflow-hidden rounded-full border border-border p-1">
                 <img
-                  src={fotoConvite.url}
+                  src="/jadson-perfil-convites-atual.jpg"
                   alt="Jadson Fernando"
                   className="h-full w-full rounded-full object-cover grayscale-[0.6]"
                   loading="lazy"

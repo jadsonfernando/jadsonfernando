@@ -1,5 +1,8 @@
 # Roadmap
 
+- [x] Corrigir imagens para hospedagem externa e testar todas as páginas.
+- [ ] Conferir a versão atualizada em jadsonfernando.vercel.app (aguarda nova publicação na Vercel).
+
 - [x] Atualizar o título Math.Lab e sua descrição conforme a redação enviada.
 
 - [x] Atualizar a foto principal pelo retrato sorrindo e aplicar refinamentos visuais e de movimento na abertura.
