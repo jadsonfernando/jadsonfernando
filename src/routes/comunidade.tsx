@@ -23,7 +23,7 @@ export const Route = createFileRoute("/comunidade")({
 const cards = [
   {
     icon: Users,
-    title: "Para professores por professores",
+    title: "De profe. para profe. 🤝",
   },
   {
     icon: BookOpen,
