@@ -6,9 +6,9 @@ import { SiteLayout, PageShell } from "@/components/SiteLayout";
 export const Route = createFileRoute("/convites")({
   head: () => ({
     meta: [
-      { title: "Convites — Jadson Fernando" },
+      { title: "Contato — Jadson Fernando" },
       { name: "description", content: "Convide o Prof. Jadson Fernando para palestras, formações, mentorias e bancas." },
-      { property: "og:title", content: "Convites — Jadson Fernando" },
+      { property: "og:title", content: "Contato — Jadson Fernando" },
       { property: "og:description", content: "Contrate palestras, formações e mentorias sob medida." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -49,7 +49,7 @@ function Page() {
   return (
     <SiteLayout>
       <PageShell
-        kicker="Convites"
+        kicker="Contato"
         title="Contrate uma experiência transformadora."
         lede="Escolha o formato e conte o contexto — eu cuido do resto: conteúdo sob medida, entrega impecável e impacto que fica."
       >
@@ -70,15 +70,17 @@ function Page() {
             <div className="mt-2 grid grid-cols-[auto_minmax(0,1fr)] items-center gap-4">
               <div className="h-28 w-28 sm:h-32 sm:w-32 shrink-0 overflow-hidden rounded-full border border-border p-1">
                 <img
-                  src="/jadson-perfil-convites-atual.jpg"
+                  src="/jadson-contato-retrato.jpg"
                   alt="Jadson Fernando"
-                  className="h-full w-full rounded-full object-cover grayscale-[0.6]"
+                  className="h-full w-full rounded-full object-cover object-[50%_32%] grayscale brightness-[1.3]"
+                  width={768}
+                  height={1152}
                   loading="lazy"
                 />
               </div>
               <div className="min-w-0">
                 <div className="font-display text-base text-foreground">Jadson Fernando</div>
-                <div className="text-sm text-muted-foreground">Quem recebe e responde o seu convite.</div>
+                <div className="text-sm text-muted-foreground">Conexões que inspiram novas possibilidades.</div>
               </div>
             </div>
           </div>

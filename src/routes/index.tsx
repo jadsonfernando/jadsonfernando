@@ -205,7 +205,7 @@ function Index() {
             {[
               { to: "/eventos", k: "agenda", t: "Eventos" },
               { to: "/projetos", k: "trabalhos", t: "Projetos" },
-              { to: "/convites", k: "fale comigo", t: "Convites" },
+              { to: "/convites", k: "fale comigo", t: "Contato" },
             ].map((c) => (
               <Link key={c.to} to={c.to} className="group bg-card border border-border p-10 hover:border-primary hover:bg-primary/5 transition-colors">
                 <div className="font-display text-xs tracking-wider text-muted-foreground group-hover:text-primary">

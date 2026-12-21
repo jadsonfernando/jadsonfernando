@@ -8,7 +8,7 @@ const nav = [
   { to: "/praticas-pedagogicas", label: "Práticas Pedagógicas" },
   { to: "/projetos", label: "Projetos" },
   { to: "/comunidade", label: "Comunidade" },
-  { to: "/convites", label: "Convites" },
+  { to: "/convites", label: "Contato" },
   { to: "/store", label: "Store" },
 ] as const;
 
